@@ -1,0 +1,9 @@
+{
+  "date_line": "// WEEK OF DEC 1–6, 2026",
+  "items": [
+    {"product": "Azure API Mgmt + PingIDM", "tag": "CISA KEV", "cve": "CVE-2026-139934 · -80325 · -80326", "what": "Added to CISA’s exploited list Dec 4. Access-control flaws in Microsoft APIM and Ping Identity."},
+    {"product": "JetBrains TeamCity", "tag": "IN THE WILD", "cve": "CVE-2026-136858", "what": "Attackers tried hijacking build agents one day after disclosure. On-prem only."},
+    {"product": "Veeam Service Provider Console", "tag": "IN THE WILD", "cve": "CVE-2026-58072 · -58073", "what": "Critical flaws patched in August are now under attack. MSPs: update."},
+    {"product": "Acronis Backup plugin", "tag": "CISA KEV", "cve": "CVE-2026-87887", "what": "cPanel / WHM / Plesk backup extension leaks data. Hotfix out now."}
+  ]
+}
