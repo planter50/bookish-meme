@@ -1,0 +1,9 @@
+{
+  "date_line": "// WEEK OF DEC 7–11, 2026",
+  "items": [
+    {"product": "Microsoft IIS", "tag": "CISA KEV", "cve": "CVE-2026-105519", "what": "Patch Tuesday zero-day: remote code execution in IIS web servers. Added to KEV Dec 10."},
+    {"product": "F5 BIG-IP APM", "tag": "CISA KEV", "cve": "CVE-2026-145717", "what": "Code-injection flaw in BIG-IP access policy manager. F5 urges emergency fixes."},
+    {"product": "Cisco Secure Email Gateway", "tag": "CISA KEV", "cve": "CVE-2026-131530", "what": "Code-injection flaw in Cisco’s email security appliance. Added to KEV Dec 9."},
+    {"product": "WhatsApp", "tag": "CISA KEV", "cve": "CVE-2026-23871", "what": "Input-validation flaw in Meta’s WhatsApp exploited in attacks. Update the app."}
+  ]
+}
