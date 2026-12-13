@@ -1,0 +1,188 @@
+[
+ {
+  "id": "padlock",
+  "image": "cyberebels-social/06-Padlock.jpg",
+  "alt_text": "Myth vs fact: The padlock doesn't mean safe. It only means the connection is encrypted; scam sites get one free. cyberebels.com",
+  "caption": "That padlock 🔒 doesn't mean a site is safe. It only means the connection is encrypted, and scam sites get one for free. Inspect any site's certificate with our free SSL Inspector.\n🔗 cyberebels.com (link in bio)\n#websecurity #https #scamalert #cybersecurity #infosec #cyberebels"
+ },
+ {
+  "id": "delivery-text",
+  "kicker": "SCAM ALERT",
+  "headline": "That “missed delivery” text is bait.",
+  "highlight": "is bait.",
+  "points": [
+   "Don't tap the link. Open the carrier's app or site yourself.",
+   "A small fee to “release” your parcel is the hook.",
+   "Track orders from the store's own order page instead."
+  ],
+  "cta": "Check a link free",
+  "alt_text": "Scam alert: That missed delivery text is bait. Don't tap the link, open the carrier's app yourself. A small fee to release your parcel is the hook. Track orders from the store's order page. cyberebels.com",
+  "caption": "Got a “we missed your delivery” text? 📦 That's one of the busiest scams of the holidays.\nDon't tap the link. Open the carrier's app or the store's order page yourself. Got a link you're unsure about? Check it free before you click.\n🔗 cyberebels.com (link in bio)\n#scamalert #smishing #holidayscams #onlinesafety #cybersecurity #cyberebels",
+  "image": "cyberebels-social/Tip-delivery-text.jpg"
+ },
+ {
+  "id": "two-step",
+  "kicker": "TIP OF THE DAY",
+  "headline": "Turn on two-step login today.",
+  "highlight": "two-step login today.",
+  "points": [
+   "Start with your email, bank and social accounts.",
+   "An authenticator app is safer than text-message codes.",
+   "Never read a login code to anyone who calls you."
+  ],
+  "cta": "Free security tools",
+  "alt_text": "Tip of the day: Turn on two-step login today. Start with email, bank and social accounts. An authenticator app is safer than text codes. Never read a login code to anyone who calls you. cyberebels.com",
+  "caption": "A stolen password alone shouldn't be enough to get into your account. 🔐\nTurn on two-step login for your email first, since it can reset everything else. And if anyone calls asking for the code you just got, hang up.\n🔗 cyberebels.com (link in bio)\n#2fa #mfa #accountsecurity #cybersecurity #techtips #cyberebels",
+  "image": "cyberebels-social/Tip-two-step.jpg"
+ },
+ {
+  "id": "password-reuse",
+  "kicker": "TIP OF THE DAY",
+  "headline": "One leaked password can open them all.",
+  "highlight": "open them all.",
+  "points": [
+   "Attackers try leaked passwords on other sites.",
+   "Use a different password for every account.",
+   "Let a password manager create and remember them."
+  ],
+  "cta": "Free Password Check",
+  "alt_text": "Tip of the day: One leaked password can open them all. Attackers try leaked passwords on other sites. Use a different password for every account. Let a password manager remember them. cyberebels.com",
+  "caption": "Reusing one password is like using one key for your house, car and office. 🔑\nWhen one site leaks it, attackers try it everywhere else. Check if yours has leaked, privately: it never leaves your device in full.\n🔗 cyberebels.com (link in bio)\n#passwordsecurity #databreach #passwordmanager #cybersecurity #privacy #cyberebels",
+  "image": "cyberebels-social/Tip-password-reuse.jpg"
+ },
+ {
+  "id": "updates",
+  "kicker": "TIP OF THE DAY",
+  "headline": "That update prompt is a security fix.",
+  "highlight": "security fix.",
+  "points": [
+   "Many updates patch holes attackers already use.",
+   "Turn on automatic updates for phone, browser and apps.",
+   "Restart when asked. Some fixes only apply after it."
+  ],
+  "cta": "See exploited bugs",
+  "alt_text": "Tip of the day: That update prompt is a security fix. Many updates patch holes attackers already use. Turn on automatic updates. Restart when asked. cyberebels.com",
+  "caption": "“Remind me tomorrow” is how a lot of hacks start. ⏳\nUpdates often close holes that attackers are already using. Turn on automatic updates and restart when asked. See which bugs are being exploited right now in our live list.\n🔗 cyberebels.com (link in bio)\n#patchnow #updates #cybersecurity #infosec #techtips #cyberebels",
+  "image": "cyberebels-social/Tip-updates.jpg"
+ },
+ {
+  "id": "gift-cards",
+  "kicker": "SCAM ALERT",
+  "headline": "Asked to pay with gift cards? It's a scam.",
+  "highlight": "It's a scam.",
+  "points": [
+   "Real companies and agencies don't demand gift cards.",
+   "Scammers want the numbers on the back of the card.",
+   "Hang up and call a number you look up yourself."
+  ],
+  "cta": "Spot a fake email",
+  "alt_text": "Scam alert: Asked to pay with gift cards? It's a scam. Real companies and agencies don't demand gift cards. Scammers want the numbers on the back. Hang up and call a number you look up yourself. cyberebels.com",
+  "caption": "“Pay the fine in gift cards or else.” 🎁 No real business or government agency works that way.\nIf someone pushes you to buy gift cards and read them the numbers, stop and hang up. Share this with someone who might get that call.\n🔗 cyberebels.com (link in bio)\n#scamalert #giftcardscam #fraudprevention #onlinesafety #cybersecurity #cyberebels",
+  "image": "cyberebels-social/Tip-gift-cards.jpg"
+ },
+ {
+  "id": "public-wifi",
+  "kicker": "TRAVEL TIP",
+  "headline": "Free Wi-Fi? Check the name first.",
+  "highlight": "name first.",
+  "points": [
+   "Ask staff for the exact network name.",
+   "Turn off auto-join for open networks.",
+   "Do your banking on mobile data, not public Wi-Fi."
+  ],
+  "cta": "Free security tools",
+  "alt_text": "Travel tip: Free Wi-Fi? Check the name first. Ask staff for the exact network name. Turn off auto-join for open networks. Do your banking on mobile data. cyberebels.com",
+  "caption": "Traveling for the holidays? ✈️ “Airport_Free_WiFi” might not belong to the airport.\nAnyone can name a hotspot anything. Ask staff for the real network name, and save banking for your phone's data.\n🔗 cyberebels.com (link in bio)\n#travelsecurity #publicwifi #privacy #cybersecurity #techtips #cyberebels",
+  "image": "cyberebels-social/Tip-public-wifi.jpg"
+ },
+ {
+  "id": "sender-address",
+  "kicker": "TIP OF THE DAY",
+  "headline": "Check the sender's real address.",
+  "highlight": "real address.",
+  "points": [
+   "Tap the sender's name to see the full address.",
+   "Watch for lookalikes like “rn” posing as “m”.",
+   "Unsure? Paste the email into our free analyzer."
+  ],
+  "cta": "Free Phishing Analyzer",
+  "alt_text": "Tip of the day: Check the sender's real address. Tap the sender's name to see the full address. Watch for lookalikes like rn posing as m. Paste the email into the free Phishing Analyzer. cyberebels.com",
+  "caption": "The name says “PayPal”. The address says something else. 👀\nAlways tap the sender's name to see the real address, and look for swapped letters. Still unsure? Our free Phishing Analyzer checks it in your browser.\n🔗 cyberebels.com (link in bio)\n#phishing #emailsecurity #scamawareness #cybersecurity #techtips #cyberebels",
+  "image": "cyberebels-social/Tip-sender-address.jpg"
+ },
+ {
+  "id": "encoded",
+  "kicker": "MYTH VS FACT",
+  "headline": "Encoded isn't encrypted.",
+  "highlight": "encrypted.",
+  "points": [
+   "Base64 hides text from your eyes, not from anyone else.",
+   "Login tokens like JWTs can be read by anyone who has them.",
+   "Never paste real tokens into random websites."
+  ],
+  "cta": "Free Decoder Bench",
+  "alt_text": "Myth vs fact: Encoded isn't encrypted. Base64 hides text from your eyes, not from anyone else. JWT login tokens can be read by anyone who has them. Never paste real tokens into random websites. cyberebels.com",
+  "caption": "Scrambled-looking text isn't secret text. 🧩\nBase64 and JWT tokens can be decoded by anyone in seconds. Try it on our free Decoder Bench, and keep real tokens to yourself.\n🔗 cyberebels.com (link in bio)\n#encoding #jwt #ctf #cybersecurity #infosec #cyberebels",
+  "image": "cyberebels-social/Tip-encoded.jpg"
+ },
+ {
+  "id": "qr-codes",
+  "kicker": "SCAM ALERT",
+  "headline": "Scanning a QR code? Check where it goes.",
+  "highlight": "where it goes.",
+  "points": [
+   "Fake QR stickers can cover real ones on signs and meters.",
+   "Read the link preview before you open it.",
+   "Pay through the official app or website instead."
+  ],
+  "cta": "Check a link free",
+  "alt_text": "Scam alert: Scanning a QR code? Check where it goes. Fake QR stickers can cover real ones. Read the link preview before you open it. Pay through the official app instead. cyberebels.com",
+  "caption": "A QR code is just a link you can't read. 📱\nScammers stick fake codes over real ones on parking meters and signs. Check the preview before you tap, and pay through the official app.\n🔗 cyberebels.com (link in bio)\n#qrcode #scamalert #onlinesafety #cybersecurity #techtips #cyberebels",
+  "image": "cyberebels-social/Tip-qr-codes.jpg"
+ },
+ {
+  "id": "recovery-info",
+  "kicker": "TIP OF THE DAY",
+  "headline": "Check your account recovery details.",
+  "highlight": "recovery details.",
+  "points": [
+   "An old phone number can lock you out for good.",
+   "Update the backup email and phone on key accounts.",
+   "Save your backup codes somewhere safe and offline."
+  ],
+  "cta": "Free security tools",
+  "alt_text": "Tip of the day: Check your account recovery details. An old phone number can lock you out. Update backup email and phone on key accounts. Save backup codes somewhere safe. cyberebels.com",
+  "caption": "Five minutes now can save you from losing an account later. ⏱️\nIf your recovery phone or email is out of date, you may not be able to get back in after a hack. Check your email and bank accounts today.\n🔗 cyberebels.com (link in bio)\n#accountsecurity #cybersecurity #privacy #techtips #onlinesafety #cyberebels",
+  "image": "cyberebels-social/Tip-recovery-info.jpg"
+ },
+ {
+  "id": "phone-lock",
+  "kicker": "TIP OF THE DAY",
+  "headline": "Your phone holds everything. Lock it well.",
+  "highlight": "Lock it well.",
+  "points": [
+   "Use a 6-digit PIN or a longer passcode.",
+   "Set the screen to lock after a minute or less.",
+   "Turn on your phone's find-and-erase feature."
+  ],
+  "cta": "Free security tools",
+  "alt_text": "Tip of the day: Your phone holds everything. Lock it well. Use a 6-digit PIN or longer passcode. Set the screen to lock after a minute. Turn on find and erase. cyberebels.com",
+  "caption": "Your phone opens your email, your bank and your photos. 📲\nA longer passcode, a quick auto-lock and remote erase turned on mean a lost phone stays a lost phone, not a stolen identity.\n🔗 cyberebels.com (link in bio)\n#mobilesecurity #privacy #cybersecurity #techtips #onlinesafety #cyberebels",
+  "image": "cyberebels-social/Tip-phone-lock.jpg"
+ },
+ {
+  "id": "urgency",
+  "kicker": "TIP OF THE DAY",
+  "headline": "Rushed? That's the scam talking.",
+  "highlight": "scam talking.",
+  "points": [
+   "Scammers add deadlines so you act before you think.",
+   "Pause, then check the claim another way.",
+   "Real companies give you time to call them back."
+  ],
+  "cta": "Spot a fake email",
+  "alt_text": "Tip of the day: Rushed? That's the scam talking. Scammers add deadlines so you act before you think. Pause and check another way. Real companies give you time to call back. cyberebels.com",
+  "caption": "“Act now or your account will be closed.” ⏰ Pressure is the oldest trick there is.\nWhen a message rushes you, slow down and check it a different way, like calling the number on your card.\n🔗 cyberebels.com (link in bio)\n#phishing #scamawareness #fraudprevention #cybersecurity #onlinesafety #cyberebels",
+  "image": "cyberebels-social/Tip-urgency.jpg"
+ }
+]
