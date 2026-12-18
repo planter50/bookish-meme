@@ -1,0 +1,9 @@
+{
+  "date_line": "// WEEK OF DEC 14–18, 2026",
+  "items": [
+    {"product": "Cisco ASA / FTD firewalls", "tag": "CISA KEV", "cve": "CVE-2026-131524", "what": "Heap overflow in the VPN web server, now under active attack."},
+    {"product": "Microsoft IIS (HTTP.sys)", "tag": "CISA KEV", "cve": "CVE-2026-145705", "what": "“IIS2Bleed” memory leak exposes keys and secrets from IIS servers. Patch now."},
+    {"product": "Fortinet FortiWeb", "tag": "CISA KEV", "cve": "CVE-2026-142383", "what": "Path-traversal flaw lets attackers act as admin without logging in."},
+    {"product": "Barracuda Email Gateway", "tag": "CISA KEV", "cve": "CVE-2026-151754", "what": "Command injection lets unauthenticated attackers run OS commands."}
+  ]
+}
