@@ -1,0 +1,29 @@
+{
+  "date_line": "// WEEK OF DEC 18–25, 2026",
+  "items": [
+    {
+      "product": "Apple iOS / iPadOS / macOS",
+      "tag": "CISA KEV",
+      "cve": "CVE-2026-145459",
+      "what": "Zero-day in MobileBackup used in targeted attacks. Update to iOS 27.3.1 now."
+    },
+    {
+      "product": "ServiceNow AI Platform",
+      "tag": "CISA KEV",
+      "cve": "CVE-2026-138442",
+      "what": "Sandbox escape lets attackers run code without logging in. Patch now."
+    },
+    {
+      "product": "Mitel MiCollab",
+      "tag": "CISA KEV",
+      "cve": "CVE-2026-146857 + 7 more",
+      "what": "Eight flaws incl. SQL injection, command injection and hard-coded creds."
+    },
+    {
+      "product": "Acronis Backup",
+      "tag": "CISA KEV",
+      "cve": "CVE-2026-152070 · -152079",
+      "what": "Authorization bypass and command-injection flaws, now exploited."
+    }
+  ]
+}
